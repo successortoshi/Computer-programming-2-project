@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- If Visual Studio says this framework is not installed, change net48 to net472 -->
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>LibraryManagement</RootNamespace>
+    <AssemblyName>LibraryManagement</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Data" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The SQL script is embedded so the program can create the database on first run -->
+    <EmbeddedResource Include="..\..\database\schema_and_data.sql" Link="Database\schema_and_data.sql" LogicalName="schema_and_data.sql" />
+  </ItemGroup>
+
+</Project>
